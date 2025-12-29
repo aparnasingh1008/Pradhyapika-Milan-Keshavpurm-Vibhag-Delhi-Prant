@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Seva Foundation | Public Welfare NGO</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f4f7;
+}
+header {
+    background: #198754;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #145c3f;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+section {
+    padding: 20px;
+}
+.box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+footer {
+    background: #198754;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+button {
+    background: #198754;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background: #145c3f;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>SEVA FOUNDATION</h1>
+<p>NGO for Education, Health & Social Welfare</p>
+<p><i>College Mini Project & NGO Website</i></p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#education">Education</a>
+<a href="#health">Health</a>
+<a href="#volunteer">Volunteer</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="box">
+<h2>About Us</h2>
+<p>Seva Foundation is a non-profit organization working for public welfare through education, healthcare, women empowerment, and awareness programs.</p>
+<p>This website is developed as a <b>college academic project</b> and can also be used by NGOs for spreading social awareness.</p>
+</div>
+</section>
+
+<section id="services">
+<div class="box">
+<h2>Our Welfare Services</h2>
+<ul>
+<li>Free education support for poor students</li>
+<li>Health awareness and medical camps</li>
+<li>Women and child welfare programs</li>
+<li>Environmental protection drives</li>
+<li>Government scheme awareness</li>
+</ul>
+</div>
+</section>
+
+<section id="education">
+<div class="box">
+<h2>Education Welfare</h2>
+<p>We provide:</p>
+<ul>
+<li>Scholarship information</li>
+<li>Free online learning resources</li>
+<li>Career guidance for students</li>
+<li>Skill development programs</li>
+</ul>
+</div>
+</section>
+
+<section id="health">
+<div class="box">
+<h2>Health Welfare</h2>
+<ul>
+<li>Free health checkup camps</li>
+<li>Vaccination awareness</li>
+<li>Nutrition programs</li>
+<li>Emergency helpline information</li>
+</ul>
+</div>
+</section>
+
+<section id="volunteer">
+<div class="box">
+<h2>Volunteer With Us</h2>
+<p>Students and social workers can join as volunteers.</p>
+<p>Opportunities available in:</p>
+<ul>
+<li>Teaching</li>
+<li>Health camps</li>
+<li>Awareness campaigns</li>
+<li>Website & digital support</li>
+</ul>
+<button>Join as Volunteer</button>
+</div>
+</section>
+
+<section id="contact">
+<div class="box">
+<h2>Contact Us</h2>
+<p><b>Email:</b> sevafoundation@gmail.com</p>
+<p><b>Phone:</b> +91 98765 43210</p>
+<p><b>Address:</b> India</p>
+</div>
+</section>
+
+<footer>
+<p>© 2025 Seva Foundation | NGO & College Project</p>
+</footer>
+
+</body>
+</html>
